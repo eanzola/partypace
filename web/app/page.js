@@ -9,7 +9,7 @@ export default function Home() {
         textAlign: "center",
       }}
     >
-      <h1>Hello world! I am Party Pace. LFG!</h1>
+      <h1>Hello world! I am Party Pace. LFG! 🚀</h1>
     </main>
   );
 }
